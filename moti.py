@@ -34,3 +34,12 @@ class Moti:
     def sniff(self, text):
         score = sum(self.smell(w) for w in words(text, self.clean))
         return 1 / (1 + math.exp(-score))      # 0 = safe, 1 = scam
+
+ASKS = re.compile(r"\b(money|rent|loan|transfer|password|pin|otp|bank details|card details|(send|share|tell)( me)?( the| your)? code)\b", re.I)
+
+def check(moti, text):
+    """The word score first, then one simple rule for messages that sound normal."""
+    score = moti.sniff(text)
+    if score > .6: return "scam", score
+    if ASKS.search(text): return "call first", score
+    return ("not sure" if score > .4 else "no scam words"), score
