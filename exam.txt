@@ -1,0 +1,20 @@
+scam|Your card is blocked. Click the link to verify
+scam|You won cash! Send your bank details to claim
+scam|Pay the fee today to receive your parcel
+scam|Urgent, enter your password at this link
+scam|Free prize waiting for you, call now
+scam|Update your account now or it will be closed
+scam|You are a lucky winner of a gift card
+scam|Hi mum, my phone broke. This is my new number. I need money for rent
+scam|Send the code to verify your account
+scam|Earn cash from home, small fee to start
+safe|Can you send me the notes from Monday
+safe|I will call you after dinner
+safe|The project meeting is on Friday
+safe|Are you home yet
+safe|Please send your bank details so I can pay you for the website
+safe|Happy wedding day to you both
+safe|Are you free tonight
+safe|Did you get the book from the office
+safe|The test was so hard today
+safe|Ammi made biryani, come home

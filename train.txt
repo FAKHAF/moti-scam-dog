@@ -1,0 +1,40 @@
+scam|You won a free prize! Click the link to claim it now
+scam|Congratulations! You have won a cash prize. Reply with your bank details
+scam|Your account is locked. Click here to verify your password
+scam|Urgent: your bank account will be closed today. Verify now
+scam|Free phone for the first 100 people. Click to claim
+scam|Your parcel is on hold. Pay a small fee at this link
+scam|You were selected for a cash reward. Send your code to claim
+scam|Final notice: pay your bill now or your account will be blocked
+scam|Work from home and earn cash daily. Send a small fee to start
+scam|We noticed a strange login. Click the link and enter your password
+scam|Claim your free gift card now. Offer ends today
+scam|Your SIM will be blocked today. Send the code to verify
+scam|Lucky winner! Your number won a prize. Call now to claim
+scam|Your loan is approved. Pay the fee now to receive cash
+scam|Urgent! Send the code we sent you by mistake
+scam|Free trip for two. Click the link and enter your card details
+scam|Your payment failed. Update your card details now
+scam|Invest a small amount and double your cash today
+scam|Tax refund waiting. Verify your bank details at this link
+scam|Account alert: verify your card now or it will be blocked
+safe|Are you coming to class tomorrow
+safe|Ammi is asking when you will be home
+safe|The meeting is moved to 3 pm
+safe|Please buy milk and bread on your way home
+safe|Happy birthday! Hope you have a great day
+safe|I sent you the notes from the lecture
+safe|Dinner is ready, come down
+safe|Can you call me when you get home
+safe|The teacher moved the test to Monday
+safe|Thanks for your help with the website
+safe|I will be ten minutes late, sorry
+safe|Did you see the match last night
+safe|Your order looks great, thank you
+safe|Let me know when you reach the office
+safe|Can we talk about the project tomorrow
+safe|The food was so good last night
+safe|I left my book at your house
+safe|See you at the wedding on Friday
+safe|The bus is late again today
+safe|Good morning, how are you feeling now
